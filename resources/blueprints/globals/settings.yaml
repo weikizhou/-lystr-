@@ -134,3 +134,6 @@ tabs:
           -
             handle: not_found_text
             field: { type: markdown, display: Text, buttons: [bold, italic, link] }
+          -
+            handle: not_found_link_label
+            field: { type: text, display: 'Back link label', instructions: 'Links to the home page.', width: 50 }

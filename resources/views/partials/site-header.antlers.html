@@ -4,7 +4,7 @@
             <a href="{{ url }}"{{ if is_current }} class="is-active" aria-current="page"{{ /if }}>{{ title }}</a>
         {{ /nav:main }}
     </nav>
-    <a class="logo" href="/" aria-label="{{ settings:brand_name }} home">{{ settings:brand_name }}</a>
+    <a class="logo" href="{{ link to="/" absolute="true" }}" aria-label="{{ settings:brand_name }} home">{{ settings:brand_name }}</a>
     <div class="tools">
         <button class="icon-btn search-btn" aria-label="Search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10.6" cy="10.6" r="8.1"/><path d="M16.6 16.6l5.6 5.6"/></svg>

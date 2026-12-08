@@ -3,5 +3,6 @@
     <h1 class="page-title">{{ settings:not_found_title }}</h1>
     <div class="page-body">
         {{ settings:not_found_text }}
+        {{ if settings:not_found_link_label }}<p><a href="{{ link to="/" absolute="true" }}">{{ settings:not_found_link_label }}</a></p>{{ /if }}
     </div>
 </section>

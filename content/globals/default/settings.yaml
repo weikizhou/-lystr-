@@ -31,5 +31,4 @@ not_found_kicker: 'Error 404'
 not_found_title: 'Page not found'
 not_found_text: |-
   The page you’re looking for has moved or no longer exists.
-
-  [Back to the collection](/)
+not_found_link_label: 'Back to the collection'
