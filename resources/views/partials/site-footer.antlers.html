@@ -1,0 +1,61 @@
+<footer class="site-footer">
+    <div class="wrap">
+        <form class="signup" id="signup" novalidate data-success="{{ settings:newsletter_success | sanitize }}" data-error="{{ settings:newsletter_error | sanitize }}">
+            <label class="sr-only" for="email">Email address</label>
+            <input id="email" type="email" placeholder="{{ settings:newsletter_placeholder | sanitize }}" autocomplete="email" required>
+            <button type="submit">{{ settings:newsletter_button }}</button>
+            <span class="form-msg" id="formMsg" role="status"></span>
+        </form>
+        {{ if settings:newsletter_fine_print }}
+        <div class="fine-print">{{ settings:newsletter_fine_print }}</div>
+        {{ /if }}
+
+        <div class="foot-grid">
+            <div class="contact">
+                {{ if settings:contact_email }}
+                <div class="contact-block">
+                    <span class="label">{{ settings:label_contact }}</span>
+                    <p class="contact-big"><a href="{{ settings:contact_url ?? '#' }}">{{ settings:contact_email }}</a></p>
+                </div>
+                {{ /if }}
+                {{ if settings:social_links }}
+                <div class="contact-block">
+                    <span class="label">{{ settings:label_social }}</span>
+                    <p class="contact-big">{{ settings:social_links }}{{ unless first }}{{ if last }}/ {{ else }} / {{ /if }}{{ /unless }}<a href="{{ url ?? '#' }}">{{ label }}</a>{{ /settings:social_links }}</p>
+                </div>
+                {{ /if }}
+            </div>
+            <ul class="links" aria-label="Shop">
+                {{ nav:footer_shop max_depth="1" }}
+                <li><a href="{{ url }}">{{ title }}</a></li>
+                {{ /nav:footer_shop }}
+            </ul>
+            <ul class="links" aria-label="Company">
+                {{ nav:footer_company max_depth="1" }}
+                <li><a href="{{ url }}">{{ title }}</a></li>
+                {{ /nav:footer_company }}
+            </ul>
+        </div>
+
+        <div class="foot-bottom">
+            <a class="foot-logo" href="#top">{{ settings:brand_name }}</a>
+            <div class="pay">
+                <span class="label">{{ settings:label_payments }}</span>
+                <div class="pay-icons" aria-label="Accepted payment methods">
+                    <span class="pm pm--klarna">Klarna.</span>
+                    <span class="pm pm--tamara">tamara</span>
+                    <span class="pm pm--afterpay">afterpay<svg viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="1.4"><path d="M3 4.5h6L7 2.5M9 7.5H3l2 2"/></svg></span>
+                    <span class="pm pm--visa">VISA</span>
+                    <span class="pm pm--mc" aria-label="Mastercard"><i></i><i></i></span>
+                    <span class="pm pm--amex">AM<br>EX</span>
+                </div>
+            </div>
+            {{ if settings:legal_link_text }}
+            <div class="legal">
+                <span class="label">{{ settings:label_legal }}</span>
+                <a href="{{ settings:legal_link_url ?? '#' }}">{{ settings:legal_link_text }}</a>
+            </div>
+            {{ /if }}
+        </div>
+    </div>
+</footer>

@@ -1,0 +1,32 @@
+<header class="site-header" id="top">
+    <nav class="primary-nav" aria-label="Departments">
+        {{ nav:main max_depth="1" }}
+            <a href="{{ url }}"{{ if is_current }} class="is-active" aria-current="page"{{ /if }}>{{ title }}</a>
+        {{ /nav:main }}
+    </nav>
+    <a class="logo" href="/" aria-label="{{ settings:brand_name }} home">{{ settings:brand_name }}</a>
+    <div class="tools">
+        <button class="icon-btn search-btn" aria-label="Search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="10.6" cy="10.6" r="8.1"/><path d="M16.6 16.6l5.6 5.6"/></svg>
+        </button>
+        <span class="sep" aria-hidden="true"></span>
+        <button class="icon-btn bag-btn" aria-label="Shopping bag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M4.2 9.2c0-.9.7-1.6 1.6-1.6h12.4c.9 0 1.6.7 1.6 1.6l-.9 10.4c-.1 1.2-1.1 2.1-2.3 2.1H7.4c-1.2 0-2.2-.9-2.3-2.1z"/><path d="M8.3 7.6V6.3a3.7 3.7 0 017.4 0v1.3"/><path d="M8.6 12.2h6.8" stroke-linecap="round"/></svg>
+            <span class="bag-count" aria-live="polite">0</span>
+        </button>
+        <span class="sep" aria-hidden="true"></span>
+        <button class="icon-btn" aria-label="Account">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="6.8" r="4.6"/><path d="M3.6 20.2c0-3.4 3.4-5.6 8.4-5.6s8.4 2.2 8.4 5.6c0 .9-.6 1.5-1.5 1.5H5.1c-.9 0-1.5-.6-1.5-1.5z"/></svg>
+        </button>
+        <button class="menu-btn" aria-label="Open menu">
+            <svg viewBox="0 0 15 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M0 1.2h15M0 6h15M0 10.8h15"/></svg>
+            <span>{{ settings:label_menu }}</span>
+        </button>
+    </div>
+</header>
+
+{{ if settings:announcement }}
+<div class="announce">
+    {{ settings:announcement }}
+</div>
+{{ /if }}

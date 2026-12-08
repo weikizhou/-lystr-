@@ -1,0 +1,62 @@
+title: Category
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              display: Label
+              required: true
+              validate:
+                - required
+          -
+            handle: shop_url
+            field:
+              type: text
+              display: 'Link URL'
+              default: '#'
+          -
+            handle: image
+            field:
+              type: assets
+              display: Image
+              container: assets
+              max_files: 1
+              width: 50
+          -
+            handle: image_url
+            field:
+              type: text
+              display: 'Image URL (fallback)'
+              instructions: 'Used when no image is selected.'
+              width: 50
+          -
+            handle: image_alt
+            field:
+              type: text
+              display: 'Alt text (fallback)'
+          -
+            handle: department
+            field:
+              type: select
+              display: Department
+              listable: true
+              width: 50
+              options:
+                women: Women
+                men: Men
+                kids: Kids
+                life: Life
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug

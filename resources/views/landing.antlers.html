@@ -1,0 +1,81 @@
+{{# Department landing page (Women/home, Men, Kids, Life). Content comes from the entry (blueprint: pages/landing). #}}
+
+{{# Hero #}}
+<section class="hero" aria-label="{{ hero_title | sanitize }}">
+    <div class="hero-media">
+        <img class="hero-photo" id="heroPhoto" crossorigin="anonymous"
+             src="{{ hero_image:url ?? hero_image_url }}"
+             alt="{{ hero_image:alt ?? hero_image_alt | sanitize }}">
+    </div>
+    {{ hero_words = hero_title | explode(' ') }}
+    <h1 class="hero-title">{{ hero_words }}{{ unless first }} {{ /unless }}<span class="w"><span>{{ value }}</span></span>{{ /hero_words }}</h1>
+    <div class="promo">
+        <span class="promo-kicker">{{ promo_kicker }}</span>
+        <p class="promo-line">
+            <span class="pct">{{ promo_value }}<svg viewBox="0 0 112 50" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="56" cy="27" rx="54" ry="20" transform="rotate(-7 56 27)" vector-effect="non-scaling-stroke"/></svg></span>
+            <span class="promo-text">{{ promo_highlight }}</span>
+        </p>
+        {{ promo_lines }}
+        <p class="promo-text">{{ value | sanitize }}</p>
+        {{ /promo_lines }}
+    </div>
+</section>
+
+{{# Categories carousel #}}
+{{ if categories }}
+<section class="categories wrap" aria-labelledby="cat-title">
+    <div class="sec-head">
+        <h2 class="sec-title" id="cat-title">{{ categories_title }}</h2>
+        <div class="arrows">
+            <button class="arrow" id="catPrev" aria-label="Previous categories" disabled>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 8h-11M6.5 4l-4 4 4 4"/></svg>
+            </button>
+            <button class="arrow" id="catNext" aria-label="Next categories">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8h11M9.5 4l4 4-4 4"/></svg>
+            </button>
+        </div>
+    </div>
+    <div class="cat-viewport">
+        <div class="cat-track" id="catTrack">
+            {{ categories }}
+            <a class="cat-card{{ if index < 5 }} reveal{{ /if }}{{ if index == 2 }} is-active{{ /if }}"{{ if index < 5 }} style="--i:{{ index }}"{{ /if }} href="{{ shop_url ?? '#' }}">
+                <img loading="lazy" src="{{ image:url ?? image_url }}" alt="{{ image:alt ?? image_alt ?? title | sanitize }}">
+                <span class="cat-label"><strong>{{ title | sanitize }}</strong><em>{{ settings:label_shop_now }}</em></span>
+            </a>
+            {{ /categories }}
+        </div>
+    </div>
+</section>
+{{ /if }}
+
+{{# Product grid 1 #}}
+{{ if featured_products }}
+<section class="products wrap" aria-label="Featured products">
+    <div class="grid" id="grid1">
+        {{ featured_products }}{{ partial:product-card }}{{ /featured_products }}
+    </div>
+</section>
+{{ /if }}
+
+{{# Editorial split #}}
+<section class="editorial" aria-label="Editorial">
+    <figure>
+        <img loading="lazy" src="{{ editorial_image:url ?? editorial_image_url }}" alt="{{ editorial_image:alt ?? editorial_image_alt | sanitize }}">
+        {{ if editorial_caption }}<figcaption>{{ editorial_caption }}</figcaption>{{ /if }}
+    </figure>
+    <figure class="slides">
+        {{ editorial_slides }}
+        <img{{ if first }} class="is-on"{{ /if }} loading="lazy" src="{{ image:url ?? image_url }}" alt="{{ image:alt ?? alt | sanitize }}">
+        {{ /editorial_slides }}
+        {{ if editorial_slides_caption }}<figcaption>{{ editorial_slides_caption }}</figcaption>{{ /if }}
+    </figure>
+</section>
+
+{{# Product grid 2 #}}
+{{ if more_products }}
+<section class="products products--second wrap" aria-label="More products">
+    <div class="grid" id="grid2">
+        {{ more_products }}{{ partial:product-card }}{{ /more_products }}
+    </div>
+</section>
+{{ /if }}

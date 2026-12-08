@@ -1,0 +1,10 @@
+{{# One product tile. Rendered inside an entries loop, so `index` is the position in that grid. #}}
+<article class="product reveal" style="--i:{{ index % 4 }}">
+    <a class="thumb" href="{{ url ?? '#' }}">
+        {{ if badge:value }}<span class="badge">{{ badge:label }}</span>{{ /if }}
+        <img loading="lazy" src="{{ image:url ?? image_url }}" alt="{{ title | sanitize }}">
+    </a>
+    <button class="quick-add" type="button" data-name="{{ title | sanitize }}" data-label="{{ settings:label_add_to_bag | sanitize }}" data-added="{{ settings:label_added | sanitize }}">{{ settings:label_add_to_bag }}</button>
+    <h3><a href="{{ url ?? '#' }}">{{ title }}</a></h3>
+    <p class="price">${{ price | format_number(2) }}</p>
+</article>

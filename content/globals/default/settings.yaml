@@ -1,0 +1,35 @@
+brand_name: lystré
+announcement: 'lystré shift sneakers – available online only, for [him & her](#)'
+newsletter_fine_print: 'By submitting your email address, you accept our [terms & conditions](#) and [privacy policy](#)'
+contact_email: lystré@gmail.com
+contact_url: 'mailto:hello@lystre.example'
+social_links:
+  -
+    label: Facebook
+    url: '#'
+  -
+    label: Instagram
+    url: '#'
+  -
+    label: Tiktok
+    url: '#'
+legal_link_text: 'Privacy policy'
+legal_link_url: '#'
+label_menu: Menu
+label_shop_now: 'Shop now'
+label_add_to_bag: 'Add to bag'
+label_added: Added
+newsletter_placeholder: Email
+newsletter_button: Submit
+newsletter_success: 'Thank you — you’re on the list.'
+newsletter_error: 'Please enter a valid email address.'
+label_contact: Contact
+label_social: Social
+label_payments: 'We accept'
+label_legal: Legal
+not_found_kicker: 'Error 404'
+not_found_title: 'Page not found'
+not_found_text: |-
+  The page you’re looking for has moved or no longer exists.
+
+  [Back to the collection](/)

@@ -1,0 +1,17 @@
+tree:
+  -
+    id: bb2b78da-1390-41b8-b19c-34c76cdf5c7d
+    title: Women
+    entry: 049ed0c0-9796-43f7-b158-4f6129328c12
+  -
+    id: bae6acb2-1820-4055-a88d-1cb401e1ce9d
+    title: Men
+    entry: 602fd069-5dae-4713-ac7a-14ee0e90c4b4
+  -
+    id: 1094b507-af8f-4779-beef-b5c4cb520425
+    title: Kids
+    entry: 6b41a5f3-41e3-4240-b739-b7d4ec03de2f
+  -
+    id: e90289bd-2793-442f-8af5-01cd369632ee
+    title: Life
+    entry: e00207b6-4c89-4d18-8680-32d81602a97c

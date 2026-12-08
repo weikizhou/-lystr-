@@ -1,0 +1,33 @@
+tree:
+  -
+    id: 2afdc085-d169-4c69-8496-fce7a1259e24
+    title: Men’s
+    entry: 602fd069-5dae-4713-ac7a-14ee0e90c4b4
+  -
+    id: 6ed8c06a-bff1-4ee9-8463-cd221be89005
+    title: Women
+    entry: 049ed0c0-9796-43f7-b158-4f6129328c12
+  -
+    id: 37ee35e4-2fbc-4f88-8f18-1f7eafa0dbdc
+    title: Subscription
+    url: '#'
+  -
+    id: 2f83ed74-6042-410e-aa01-a011fcae860d
+    title: Wholesale
+    url: '#'
+  -
+    id: ef6d5920-57ef-401c-b519-592829677dc4
+    title: 'Gift cards'
+    url: '#'
+  -
+    id: fd200989-3bab-48e5-940e-039bf54755b4
+    title: FAQs
+    url: '#'
+  -
+    id: f4ab2aee-52a4-45f3-9ac0-7ce7e08e35bf
+    title: Craftsmanship
+    url: '#'
+  -
+    id: 6393dd1e-44b9-4cfc-8f33-07c4f7c3caae
+    title: 'Limited editions'
+    url: '#'

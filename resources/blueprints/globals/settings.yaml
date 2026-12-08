@@ -1,0 +1,136 @@
+title: Settings
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        display: Brand
+        fields:
+          -
+            handle: brand_name
+            field:
+              type: text
+              display: 'Brand name'
+              instructions: 'Used for the logo, loader and page titles.'
+          -
+            handle: announcement
+            field:
+              type: markdown
+              display: 'Announcement bar'
+              buttons:
+                - bold
+                - italic
+                - link
+      -
+        display: Footer
+        fields:
+          -
+            handle: newsletter_fine_print
+            field:
+              type: markdown
+              display: 'Newsletter fine print'
+              buttons:
+                - bold
+                - italic
+                - link
+          -
+            handle: contact_email
+            field:
+              type: text
+              display: 'Contact text'
+              width: 50
+          -
+            handle: contact_url
+            field:
+              type: text
+              display: 'Contact link'
+              instructions: 'For example mailto:hello@example.com'
+              width: 50
+          -
+            handle: social_links
+            field:
+              type: grid
+              display: 'Social links'
+              mode: table
+              add_row: 'Add link'
+              fields:
+                -
+                  handle: label
+                  field:
+                    type: text
+                    display: Label
+                -
+                  handle: url
+                  field:
+                    type: text
+                    display: URL
+          -
+            handle: legal_link_text
+            field:
+              type: text
+              display: 'Legal link text'
+              width: 50
+          -
+            handle: legal_link_url
+            field:
+              type: text
+              display: 'Legal link URL'
+              width: 50
+  labels:
+    display: Labels
+    sections:
+      -
+        display: 'Shop'
+        instructions: 'Small interface text used across every page.'
+        fields:
+          -
+            handle: label_menu
+            field: { type: text, display: 'Menu button', width: 33, validate: [required] }
+          -
+            handle: label_shop_now
+            field: { type: text, display: 'Category link', width: 33, validate: [required] }
+          -
+            handle: label_add_to_bag
+            field: { type: text, display: 'Add to bag button', width: 33, validate: [required] }
+          -
+            handle: label_added
+            field: { type: text, display: 'Added confirmation', instructions: 'Shown briefly after a product is added.', width: 33, validate: [required] }
+      -
+        display: 'Footer'
+        fields:
+          -
+            handle: newsletter_placeholder
+            field: { type: text, display: 'Newsletter placeholder', width: 33, validate: [required] }
+          -
+            handle: newsletter_button
+            field: { type: text, display: 'Newsletter button', width: 33, validate: [required] }
+          -
+            handle: newsletter_success
+            field: { type: text, display: 'Newsletter success message', width: 50, validate: [required] }
+          -
+            handle: newsletter_error
+            field: { type: text, display: 'Newsletter error message', width: 50, validate: [required] }
+          -
+            handle: label_contact
+            field: { type: text, display: 'Contact heading', width: 25, validate: [required] }
+          -
+            handle: label_social
+            field: { type: text, display: 'Social heading', width: 25, validate: [required] }
+          -
+            handle: label_payments
+            field: { type: text, display: 'Payments heading', width: 25, validate: [required] }
+          -
+            handle: label_legal
+            field: { type: text, display: 'Legal heading', width: 25, validate: [required] }
+      -
+        display: 'Page not found (404)'
+        fields:
+          -
+            handle: not_found_kicker
+            field: { type: text, display: Kicker, width: 33 }
+          -
+            handle: not_found_title
+            field: { type: text, display: Title, width: 66, validate: [required] }
+          -
+            handle: not_found_text
+            field: { type: markdown, display: Text, buttons: [bold, italic, link] }

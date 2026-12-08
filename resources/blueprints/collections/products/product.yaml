@@ -1,0 +1,72 @@
+title: Product
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              display: Name
+              required: true
+              validate:
+                - required
+          -
+            handle: price
+            field:
+              type: float
+              display: 'Price (USD)'
+              required: true
+              width: 50
+              validate:
+                - required
+                - numeric
+                - 'min:0'
+          -
+            handle: badge
+            field:
+              type: select
+              display: Badge
+              clearable: true
+              width: 50
+              options:
+                best_seller: 'Best seller'
+                trending: Trending
+          -
+            handle: image
+            field:
+              type: assets
+              display: Image
+              container: assets
+              max_files: 1
+              width: 50
+          -
+            handle: image_url
+            field:
+              type: text
+              display: 'Image URL (fallback)'
+              instructions: 'Used when no image is selected.'
+              width: 50
+          -
+            handle: department
+            field:
+              type: select
+              display: Department
+              listable: true
+              width: 50
+              options:
+                women: Women
+                men: Men
+                kids: Kids
+                life: Life
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug

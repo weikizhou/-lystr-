@@ -1,0 +1,209 @@
+title: "Landing page"
+order: 2
+tabs:
+  main:
+    display: Hero
+    sections:
+      -
+        display: Hero
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          -
+            handle: hero_title
+            field:
+              type: text
+              display: Headline
+              instructions: 'Each word is animated in separately, for example “Men’s Collection”.'
+          -
+            handle: hero_image
+            field:
+              type: assets
+              display: Image
+              container: assets
+              max_files: 1
+              width: 50
+          -
+            handle: hero_image_url
+            field:
+              type: text
+              display: 'Image URL (fallback)'
+              instructions: 'Used when no image is selected.'
+              width: 50
+          -
+            handle: hero_image_alt
+            field:
+              type: text
+              display: 'Alt text (fallback)'
+              instructions: 'Used when the selected image has no alt text of its own.'
+      -
+        display: Promo
+        fields:
+          -
+            handle: promo_kicker
+            field:
+              type: text
+              display: Kicker
+              width: 33
+          -
+            handle: promo_value
+            field:
+              type: text
+              display: 'Circled value'
+              width: 33
+          -
+            handle: promo_highlight
+            field:
+              type: text
+              display: 'Text beside value'
+              width: 33
+          -
+            handle: promo_lines
+            field:
+              type: list
+              display: 'Supporting lines'
+  categories:
+    display: Categories
+    sections:
+      -
+        fields:
+          -
+            handle: categories_title
+            field:
+              type: text
+              display: 'Section title'
+          -
+            handle: categories
+            field:
+              type: entries
+              display: Categories
+              instructions: 'Shown in the carousel, in this order.'
+              collections:
+                - categories
+              mode: default
+  products:
+    display: Products
+    sections:
+      -
+        fields:
+          -
+            handle: featured_products
+            field:
+              type: entries
+              display: 'Featured products'
+              instructions: 'Grid above the editorial images (four per row).'
+              collections:
+                - products
+              mode: default
+          -
+            handle: more_products
+            field:
+              type: entries
+              display: 'More products'
+              instructions: 'Grid below the editorial images.'
+              collections:
+                - products
+              mode: default
+  editorial:
+    display: Editorial
+    sections:
+      -
+        display: 'Left image'
+        fields:
+          -
+            handle: editorial_image
+            field:
+              type: assets
+              display: Image
+              container: assets
+              max_files: 1
+              width: 50
+          -
+            handle: editorial_image_url
+            field:
+              type: text
+              display: 'Image URL (fallback)'
+              width: 50
+          -
+            handle: editorial_image_alt
+            field:
+              type: text
+              display: 'Alt text (fallback)'
+              width: 50
+          -
+            handle: editorial_caption
+            field:
+              type: text
+              display: Caption
+              width: 50
+      -
+        display: 'Right slideshow'
+        fields:
+          -
+            handle: editorial_slides
+            field:
+              type: grid
+              display: Slides
+              instructions: 'Cross-fades every few seconds.'
+              mode: stacked
+              add_row: 'Add slide'
+              fields:
+                -
+                  handle: image
+                  field:
+                    type: assets
+                    display: Image
+                    container: assets
+                    max_files: 1
+                -
+                  handle: image_url
+                  field:
+                    type: text
+                    display: 'Image URL (fallback)'
+                -
+                  handle: alt
+                  field:
+                    type: text
+                    display: 'Alt text (fallback)'
+          -
+            handle: editorial_slides_caption
+            field:
+              type: text
+              display: Caption
+  seo:
+    display: SEO
+    sections:
+      -
+        fields:
+          -
+            handle: meta_title
+            field:
+              type: text
+              display: 'Meta title'
+          -
+            handle: meta_description
+            field:
+              type: textarea
+              display: 'Meta description'
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+          -
+            handle: template
+            field:
+              type: template
+              default: landing
+              display: Template
+              localizable: true

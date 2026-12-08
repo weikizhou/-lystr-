@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="{{ site:short_locale }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ if meta_title }}{{ meta_title | sanitize }}{{ elseif title }}{{ title | sanitize }} — {{ settings:brand_name | sanitize }}{{ else }}{{ settings:brand_name | sanitize }}{{ /if }}</title>
+    {{ if meta_description }}<meta name="description" content="{{ meta_description | sanitize }}">{{ /if }}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Instrument+Serif&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
+    {{ vite src="resources/js/site.js|resources/css/site.css" }}
+</head>
+<body>
+    <div class="loader" aria-hidden="true"><span>{{ settings:brand_name }}</span></div>
+
+    {{ partial:site-header }}
+
+    <main>
+        {{ template_content }}
+    </main>
+
+    {{ partial:site-footer }}
+</body>
+</html>
